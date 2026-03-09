@@ -1,0 +1,19 @@
+answer = input("do you play this game? [yes/no]:")
+if answer.strip().lower() == "yes":
+    
+    print("welcome to the game !")
+    answer = input("do you want to go jungle or cave? [jungle/cave]:")
+    
+    if answer.strip().lower() == "jungle":
+        print("you see the hungry tiger tiger will eat you game is close")
+    elif answer.strip().lower() == "cave":
+        print("you seen the bear in front of cave")
+        answer = input("do you want fight or run? [fight / run]:")
+        
+        if answer.strip().lower() == "fight":
+            print("bear is too much strong ! you loss the game")
+        else:
+            print("wow! still you are alive")
+else:
+    print("The game was closed")
+    
